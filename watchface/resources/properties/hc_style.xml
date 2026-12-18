@@ -1,0 +1,10 @@
+<properties>
+    <property id="WorkerUrl" type="string"></property>
+    <property id="UpdateInterval" type="number">5</property>
+    <property id="ColorAll" type="number">-1</property>
+    <property id="ColorTime" type="number">16777215</property>
+    <property id="ColorDate" type="number">11184810</property>
+    <property id="ColorValues" type="number">11184810</property>
+    <property id="ColorIcons" type="number">-1</property>
+    <property id="ColorArcs" type="number">35071</property>
+</properties>

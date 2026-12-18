@@ -1,0 +1,14 @@
+<resources>
+    <bitmap id="IconBodyBattery" filename="BodyBattery.png" />
+    <bitmap id="IconSleep" filename="Sleep.png" />
+    <bitmap id="IconRecovery" filename="Recovery.png" />
+    <bitmap id="IconReadiness" filename="Readiness.png" />
+    <bitmap id="IconIntensity" filename="Intensity.png" />
+    <bitmap id="IconWater" filename="Water.png" />
+    <bitmap id="IconBattery" filename="Battery.png" />
+    <bitmap id="IconStress" filename="Stress.png" />
+    <bitmap id="IconSunrise" filename="Sunrise.png" />
+    <bitmap id="IconSunset" filename="Sunset.png" />
+    <bitmap id="IconAcuteLoad" filename="AcuteLoad.png" />
+    <bitmap id="IconSteps" filename="Steps.png" />
+</resources>

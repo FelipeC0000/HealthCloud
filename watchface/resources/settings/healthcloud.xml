@@ -1,0 +1,5 @@
+<settings>
+    <setting propertyKey="@Properties.WatchAccessToken" title="@Strings.WatchTokenTitle">
+        <settingConfig type="alphaNumeric" required="false" />
+    </setting>
+</settings>

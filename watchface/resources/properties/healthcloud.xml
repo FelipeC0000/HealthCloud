@@ -1,0 +1,3 @@
+<properties>
+    <property id="WatchAccessToken" type="string"></property>
+</properties>

@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "healthcloud",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-11",
+  "triggers": { "crons": ["0,30 * * * *"] },
+  "kv_namespaces": [
+    { "binding": "HEALTH_KV", "id": "YOUR_KV_NAMESPACE_ID" }
+  ]
+}

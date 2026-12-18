@@ -1,0 +1,25 @@
+<strings>
+    <string id="HcSetUrl">URL do Worker</string>
+    <string id="HcSetInterval">Atualizar a cada</string>
+    <string id="HcInt5">5 minutos (teste)</string>
+    <string id="HcInt30">30 minutos</string>
+    <string id="HcInt60">1 hora</string>
+    <string id="HcInt120">2 horas</string>
+    <string id="HcSetAll">Cor única para tudo</string>
+    <string id="HcSetTime">Cor da hora</string>
+    <string id="HcSetDate">Cor da data</string>
+    <string id="HcSetValues">Cor dos valores</string>
+    <string id="HcSetIcons">Cor dos ícones</string>
+    <string id="HcSetArcs">Cor dos arcos</string>
+    <string id="HcOff">Desativado</string>
+    <string id="HcOriginal">Cores originais</string>
+    <string id="HcCBranco">Branco</string>
+    <string id="HcCCinza">Cinza</string>
+    <string id="HcCAzul">Azul</string>
+    <string id="HcCCiano">Ciano</string>
+    <string id="HcCVerde">Verde</string>
+    <string id="HcCAmarelo">Amarelo</string>
+    <string id="HcCLaranja">Laranja</string>
+    <string id="HcCVermelho">Vermelho</string>
+    <string id="HcCRosa">Rosa</string>
+</strings>

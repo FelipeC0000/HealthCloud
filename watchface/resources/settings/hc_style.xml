@@ -1,0 +1,93 @@
+<settings>
+    <setting propertyKey="@Properties.WorkerUrl" title="@Strings.HcSetUrl">
+        <settingConfig type="alphaNumeric" />
+    </setting>
+    <setting propertyKey="@Properties.UpdateInterval" title="@Strings.HcSetInterval">
+        <settingConfig type="list">
+            <listEntry value="5">@Strings.HcInt5</listEntry>
+            <listEntry value="30">@Strings.HcInt30</listEntry>
+            <listEntry value="60">@Strings.HcInt60</listEntry>
+            <listEntry value="120">@Strings.HcInt120</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.ColorAll" title="@Strings.HcSetAll">
+        <settingConfig type="list">
+            <listEntry value="-1">@Strings.HcOff</listEntry>
+            <listEntry value="16777215">@Strings.HcCBranco</listEntry>
+            <listEntry value="11184810">@Strings.HcCCinza</listEntry>
+            <listEntry value="35071">@Strings.HcCAzul</listEntry>
+            <listEntry value="65535">@Strings.HcCCiano</listEntry>
+            <listEntry value="65280">@Strings.HcCVerde</listEntry>
+            <listEntry value="16776960">@Strings.HcCAmarelo</listEntry>
+            <listEntry value="16733440">@Strings.HcCLaranja</listEntry>
+            <listEntry value="16711680">@Strings.HcCVermelho</listEntry>
+            <listEntry value="16733610">@Strings.HcCRosa</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.ColorTime" title="@Strings.HcSetTime">
+        <settingConfig type="list">
+            <listEntry value="16777215">@Strings.HcCBranco</listEntry>
+            <listEntry value="11184810">@Strings.HcCCinza</listEntry>
+            <listEntry value="35071">@Strings.HcCAzul</listEntry>
+            <listEntry value="65535">@Strings.HcCCiano</listEntry>
+            <listEntry value="65280">@Strings.HcCVerde</listEntry>
+            <listEntry value="16776960">@Strings.HcCAmarelo</listEntry>
+            <listEntry value="16733440">@Strings.HcCLaranja</listEntry>
+            <listEntry value="16711680">@Strings.HcCVermelho</listEntry>
+            <listEntry value="16733610">@Strings.HcCRosa</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.ColorDate" title="@Strings.HcSetDate">
+        <settingConfig type="list">
+            <listEntry value="16777215">@Strings.HcCBranco</listEntry>
+            <listEntry value="11184810">@Strings.HcCCinza</listEntry>
+            <listEntry value="35071">@Strings.HcCAzul</listEntry>
+            <listEntry value="65535">@Strings.HcCCiano</listEntry>
+            <listEntry value="65280">@Strings.HcCVerde</listEntry>
+            <listEntry value="16776960">@Strings.HcCAmarelo</listEntry>
+            <listEntry value="16733440">@Strings.HcCLaranja</listEntry>
+            <listEntry value="16711680">@Strings.HcCVermelho</listEntry>
+            <listEntry value="16733610">@Strings.HcCRosa</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.ColorValues" title="@Strings.HcSetValues">
+        <settingConfig type="list">
+            <listEntry value="16777215">@Strings.HcCBranco</listEntry>
+            <listEntry value="11184810">@Strings.HcCCinza</listEntry>
+            <listEntry value="35071">@Strings.HcCAzul</listEntry>
+            <listEntry value="65535">@Strings.HcCCiano</listEntry>
+            <listEntry value="65280">@Strings.HcCVerde</listEntry>
+            <listEntry value="16776960">@Strings.HcCAmarelo</listEntry>
+            <listEntry value="16733440">@Strings.HcCLaranja</listEntry>
+            <listEntry value="16711680">@Strings.HcCVermelho</listEntry>
+            <listEntry value="16733610">@Strings.HcCRosa</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.ColorIcons" title="@Strings.HcSetIcons">
+        <settingConfig type="list">
+            <listEntry value="-1">@Strings.HcOriginal</listEntry>
+            <listEntry value="16777215">@Strings.HcCBranco</listEntry>
+            <listEntry value="11184810">@Strings.HcCCinza</listEntry>
+            <listEntry value="35071">@Strings.HcCAzul</listEntry>
+            <listEntry value="65535">@Strings.HcCCiano</listEntry>
+            <listEntry value="65280">@Strings.HcCVerde</listEntry>
+            <listEntry value="16776960">@Strings.HcCAmarelo</listEntry>
+            <listEntry value="16733440">@Strings.HcCLaranja</listEntry>
+            <listEntry value="16711680">@Strings.HcCVermelho</listEntry>
+            <listEntry value="16733610">@Strings.HcCRosa</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.ColorArcs" title="@Strings.HcSetArcs">
+        <settingConfig type="list">
+            <listEntry value="16777215">@Strings.HcCBranco</listEntry>
+            <listEntry value="11184810">@Strings.HcCCinza</listEntry>
+            <listEntry value="35071">@Strings.HcCAzul</listEntry>
+            <listEntry value="65535">@Strings.HcCCiano</listEntry>
+            <listEntry value="65280">@Strings.HcCVerde</listEntry>
+            <listEntry value="16776960">@Strings.HcCAmarelo</listEntry>
+            <listEntry value="16733440">@Strings.HcCLaranja</listEntry>
+            <listEntry value="16711680">@Strings.HcCVermelho</listEntry>
+            <listEntry value="16733610">@Strings.HcCRosa</listEntry>
+        </settingConfig>
+    </setting>
+</settings>
